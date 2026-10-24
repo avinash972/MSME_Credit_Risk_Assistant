@@ -1,0 +1,138 @@
+{
+  "model_name": "Logistic Regression",
+  "resampling_strategy": "NONE",
+  "training_date": "2026-10-02 13:35:11",
+  "random_seed": 42,
+  "num_train_samples": 1200,
+  "num_test_samples": 300,
+  "features": [
+    "business_age",
+    "annual_revenue",
+    "annual_expenses",
+    "existing_debt",
+    "requested_loan_amount",
+    "monthly_cash_flow",
+    "num_employees",
+    "credit_history_months",
+    "previous_defaults",
+    "repayment_history_score",
+    "credit_utilization_ratio",
+    "dti_ratio",
+    "profit",
+    "profit_margin",
+    "loan_to_income",
+    "debt_ratio",
+    "cash_flow_to_loan",
+    "cash_flow_margin"
+  ],
+  "test_metrics": {
+    "accuracy": 0.8633,
+    "precision_macro": 0.8468,
+    "recall_macro": 0.8236,
+    "f1_macro": 0.8344,
+    "precision_weighted": 0.8615,
+    "recall_weighted": 0.8633,
+    "f1_weighted": 0.8618,
+    "roc_auc_macro": 0.968,
+    "confusion_matrix": [
+      [
+        164,
+        10,
+        0
+      ],
+      [
+        17,
+        59,
+        5
+      ],
+      [
+        0,
+        9,
+        36
+      ]
+    ],
+    "class_metrics": {
+      "LOW": {
+        "precision": 0.9061,
+        "recall": 0.9425,
+        "f1_score": 0.9239
+      },
+      "MEDIUM": {
+        "precision": 0.7564,
+        "recall": 0.7284,
+        "f1_score": 0.7421
+      },
+      "HIGH": {
+        "precision": 0.878,
+        "recall": 0.8,
+        "f1_score": 0.8372
+      }
+    }
+  },
+  "comparison_table": [
+    {
+      "Model": "Logistic Regression",
+      "Resampling": "NONE",
+      "CV_F1_Macro": 0.8671,
+      "CV_Accuracy": 0.8892,
+      "CV_Recall_Macro": 0.8597
+    },
+    {
+      "Model": "Logistic Regression",
+      "Resampling": "SMOTE",
+      "CV_F1_Macro": 0.8555,
+      "CV_Accuracy": 0.8708,
+      "CV_Recall_Macro": 0.8642
+    },
+    {
+      "Model": "Logistic Regression",
+      "Resampling": "ADASYN",
+      "CV_F1_Macro": 0.8533,
+      "CV_Accuracy": 0.87,
+      "CV_Recall_Macro": 0.8693
+    },
+    {
+      "Model": "Decision Tree",
+      "Resampling": "NONE",
+      "CV_F1_Macro": 0.7559,
+      "CV_Accuracy": 0.8,
+      "CV_Recall_Macro": 0.7487
+    },
+    {
+      "Model": "Decision Tree",
+      "Resampling": "SMOTE",
+      "CV_F1_Macro": 0.7756,
+      "CV_Accuracy": 0.8008,
+      "CV_Recall_Macro": 0.7798
+    },
+    {
+      "Model": "Decision Tree",
+      "Resampling": "ADASYN",
+      "CV_F1_Macro": 0.7799,
+      "CV_Accuracy": 0.8092,
+      "CV_Recall_Macro": 0.7856
+    },
+    {
+      "Model": "Random Forest",
+      "Resampling": "NONE",
+      "CV_F1_Macro": 0.8094,
+      "CV_Accuracy": 0.8392,
+      "CV_Recall_Macro": 0.7993
+    },
+    {
+      "Model": "Random Forest",
+      "Resampling": "SMOTE",
+      "CV_F1_Macro": 0.7968,
+      "CV_Accuracy": 0.8233,
+      "CV_Recall_Macro": 0.8003
+    },
+    {
+      "Model": "Random Forest",
+      "Resampling": "ADASYN",
+      "CV_F1_Macro": 0.804,
+      "CV_Accuracy": 0.8283,
+      "CV_Recall_Macro": 0.813
+    }
+  ],
+  "version": "1.0.0"
+}

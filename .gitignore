@@ -1,0 +1,25 @@
+# Virtual environment
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Local databases & run data
+data/raw/*.csv
+data/processed/*.csv
+*.db
+*.sqlite
+data/msme_credit_risk.db
+
+# Environment & IDE
+.env
+.vscode/
+.idea/
+.DS_Store
+**/.DS_Store
+.agents/
+
+# Temporary office lock files
+~$*.docx
+~$*.pptx

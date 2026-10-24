@@ -1,0 +1,12 @@
+[server]
+maxUploadSize = 2048
+headless = false
+port = 8501
+
+[theme]
+base = "light"
+primaryColor = "#2563eb"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f8fafc"
+textColor = "#0f172a"
+font = "sans serif"
